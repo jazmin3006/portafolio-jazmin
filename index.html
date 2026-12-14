@@ -1177,6 +1177,28 @@ footer p {
     }
 }
 
+.integrator-project {
+    display: grid;
+    gap: 16px;
+    padding: clamp(16px, 3vw, 28px);
+    border: 1px solid #333;
+    border-radius: 14px;
+    background: #181818;
+}
+
+.integrator-project .btn {
+    justify-self: start;
+}
+
+.integrator-project iframe {
+    display: block;
+    width: 100%;
+    height: clamp(340px, 58vw, 570px);
+    border: 0;
+    border-radius: 8px;
+    background: #fbf0df;
+}
+
 </style>
 
 </head>
@@ -2099,8 +2121,12 @@ footer p {
             <p>Desarrollo web</p>
         </div>
     </div>
-    <h3>Portafolio web</h3>
-    <p>Galería de proyectos de diseño gráfico y multimedia.</p>
+    <article class="integrator-project">
+        <h3>Proyecto integrador · Cookies MJ</h3>
+        <p>Sitio web de galletas artesanales con catálogo y formulario de pedidos.</p>
+        <a class="btn" href="https://jazmin3006.github.io/COOKIES-MJ/" target="_blank" rel="noopener">Abrir la página de Cookies MJ</a>
+        <iframe src="https://jazmin3006.github.io/COOKIES-MJ/" title="Vista previa de Cookies MJ" loading="lazy"></iframe>
+    </article>
 </div>
 </section>
 
